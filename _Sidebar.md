@@ -1,6 +1,6 @@
 # About Project
 - [프로젝트 이름](https://github.com/codestates/im30project07/wiki)
-- [Tech Stack](https://github.com/codestates/im30project07/wiki/Tech-stack)
+- [Tech Stack](https://github.com/codestates/im30project07/wiki/Tech-Stack)
 # Team: OSamEil
 - [Team Members](https://github.com/codestates/im30project07/wiki/Team-Members)
 - [Team Rule](https://github.com/codestates/im30project07/wiki/Team-Rule)
