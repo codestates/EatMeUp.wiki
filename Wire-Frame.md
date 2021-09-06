@@ -11,7 +11,7 @@
 ## Recipe Main Page
 ![RecipeMain Page](https://user-images.githubusercontent.com/83802662/132223875-f8f45bbc-aef4-4aa9-a6cd-3d8c1d7a3566.png)
 ## RecipeDetail Page
-![RecipeDetail Page](https://user-images.githubusercontent.com/83802662/132232705-6c1d8f53-d8e8-4793-816c-eb2d4c391e93.png)
+![RecipeDetail Page](https://user-images.githubusercontent.com/80687195/132235974-2945d446-199c-4917-a1ec-c87b60fcb0f0.png)
 ## MyPage
 
 .
