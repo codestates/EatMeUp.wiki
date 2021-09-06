@@ -7,7 +7,7 @@
 ## Goto Page
 ![Goto Page](https://user-images.githubusercontent.com/83802662/132233044-deb68028-1d3b-47c9-a578-c528618349c4.png)
 ## FreezerMain Page
-![FreezerMain Page](https://user-images.githubusercontent.com/83802662/132232947-ff3844b3-d8f6-4d84-8503-09d75842bb83.png)
+![FreezerMain Page](https://user-images.githubusercontent.com/80687195/132236737-2fc2851a-c4d2-4269-9d5e-3f25ab018ee3.png)
 ## Recipe Main Page
 ![RecipeMain Page](https://user-images.githubusercontent.com/80687195/132236524-7fe61751-6656-4c33-b6fc-045eec1354f6.png)
 ## RecipeDetail Page
