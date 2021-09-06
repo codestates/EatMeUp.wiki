@@ -5,7 +5,7 @@
 ## Signup
 ![Signup Page](https://user-images.githubusercontent.com/83802662/132223324-07184442-bbb5-4259-98ed-6f84b1590431.png)
 ## Goto Page
-![Goto Page](https://user-images.githubusercontent.com/83802662/132233044-deb68028-1d3b-47c9-a578-c528618349c4.png)
+![Goto Page](https://user-images.githubusercontent.com/80687195/132237076-aecd034c-0c5a-44d8-b925-bdd862120cbe.png)
 ## FreezerMain Page
 ![FreezerMain Page](https://user-images.githubusercontent.com/80687195/132236737-2fc2851a-c4d2-4269-9d5e-3f25ab018ee3.png)
 ## Recipe Main Page
