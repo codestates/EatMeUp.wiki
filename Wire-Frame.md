@@ -20,6 +20,8 @@
 ![FreezerAdd Page](https://user-images.githubusercontent.com/83802662/132277123-95d1469a-eb46-4c2f-b073-5d4111794894.png)
 ## MyPage
 ![Mypage](https://user-images.githubusercontent.com/80687195/132339999-664dcf01-6a93-4b77-9ba1-90058fbf5ff4.png)
+## MyPage User Information
+![마이페이지 - 회원정보](https://user-images.githubusercontent.com/80687195/132341911-aed24d4d-678c-4fb5-b98e-606a06fa5d58.png)
 ## MyPage Recipe List Page
 ![Mypage Recipe](https://user-images.githubusercontent.com/80687195/132340815-f58e3719-efe6-4392-8c8e-2860bdeefa27.png)
 ## MyPage Like List Page
