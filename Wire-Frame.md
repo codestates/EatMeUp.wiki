@@ -13,7 +13,7 @@
 ## FreezerMain Page
 ![FreezerMain Page](https://user-images.githubusercontent.com/80687195/132280103-2c4a9c50-2d5c-4a16-9f1d-d709d7b18d74.png)
 ## FreezerDetail Page
-![FreezerDetail Page](https://user-images.githubusercontent.com/83802662/132276840-962fdec0-a7de-46d7-a7bf-3817d445c46d.png)
+![FreezerDetail Page](https://user-images.githubusercontent.com/80687195/132280782-c250a2b0-4a5c-42e0-8013-f08924120ced.png)
 ## FreezerAdd Page
 ![FreezerAdd Page](https://user-images.githubusercontent.com/83802662/132277123-95d1469a-eb46-4c2f-b073-5d4111794894.png)
 
