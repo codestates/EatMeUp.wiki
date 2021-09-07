@@ -21,7 +21,7 @@
 ## MyPage
 ![Mypage](https://user-images.githubusercontent.com/80687195/132339999-664dcf01-6a93-4b77-9ba1-90058fbf5ff4.png)
 ## MyPage Recipe List
-![Mypage Recipe](https://user-images.githubusercontent.com/83802662/132292253-ffe7c6e2-f771-468e-9b03-934249790ff6.png)
+![Mypage Recipe](https://user-images.githubusercontent.com/80687195/132340815-f58e3719-efe6-4392-8c8e-2860bdeefa27.png)
 ## MyPage Like List
 ![Mypage Like](https://user-images.githubusercontent.com/83802662/132292699-b8f13c84-23bd-4fa2-976c-6c7977e14a5b.png)
 ## Recipe Posting
