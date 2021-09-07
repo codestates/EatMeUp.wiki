@@ -3,7 +3,7 @@
 ## Login Page
 ![Login Page](https://user-images.githubusercontent.com/83802662/132299279-3ac0e315-af9f-4eb3-ad25-ba01ac76c1de.png)
 ## Signup
-![Signup Page](https://user-images.githubusercontent.com/83802662/132223324-07184442-bbb5-4259-98ed-6f84b1590431.png)
+![Signup Page](https://user-images.githubusercontent.com/80687195/132339465-56a99727-68c9-4d74-ae1d-9e0d0cb9a8ea.png)
 ## Goto Page
 ![Goto Page](https://user-images.githubusercontent.com/80687195/132280380-0ff3fb21-1430-4e70-b415-24b777e5b631.png)
 ## Recipe Main Page
