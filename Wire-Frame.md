@@ -16,9 +16,17 @@
 ![FreezerDetail Page](https://user-images.githubusercontent.com/80687195/132280782-c250a2b0-4a5c-42e0-8013-f08924120ced.png)
 ## FreezerAdd Page
 ![FreezerAdd Page](https://user-images.githubusercontent.com/83802662/132277123-95d1469a-eb46-4c2f-b073-5d4111794894.png)
-
-
 ## MyPage
+![Mypage](https://user-images.githubusercontent.com/83802662/132292185-c2baa8fe-51a9-4611-8e35-776cd5c7f17c.png)
+## MyPage Recipe List
+![Mypage Recipe](https://user-images.githubusercontent.com/83802662/132292253-ffe7c6e2-f771-468e-9b03-934249790ff6.png)
+## MyPage Like List
+![Mypage Like](https://user-images.githubusercontent.com/83802662/132292699-b8f13c84-23bd-4fa2-976c-6c7977e14a5b.png)
+## Recipe Posting - empty
+![Recipe Posting - empty](https://user-images.githubusercontent.com/83802662/132292890-f5b093f4-146b-4653-9452-ea0a8642b91b.png)
+## Recipe Posting - full
+![Recipe Posting - full](https://user-images.githubusercontent.com/83802662/132293076-d10446b6-3037-41df-aa56-2a363c7592e6.png)
+
 
 .
 .
