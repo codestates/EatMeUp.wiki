@@ -12,6 +12,8 @@
 ![RecipeMain Page](https://user-images.githubusercontent.com/80687195/132240481-36e26b84-c184-45ce-868b-e633602616c8.png)
 ## RecipeDetail Page
 ![RecipeDetail Page](https://user-images.githubusercontent.com/80687195/132235974-2945d446-199c-4917-a1ec-c87b60fcb0f0.png)
+## FreezerMain Page
+![FreezerMain Page](https://user-images.githubusercontent.com/83802662/132276472-cd20356c-3760-479d-9152-040b5faa2275.png)
 ## MyPage
 
 .
