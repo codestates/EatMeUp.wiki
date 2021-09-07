@@ -6,14 +6,12 @@
 ![Signup Page](https://user-images.githubusercontent.com/83802662/132223324-07184442-bbb5-4259-98ed-6f84b1590431.png)
 ## Goto Page
 ![Goto Page](https://user-images.githubusercontent.com/80687195/132237076-aecd034c-0c5a-44d8-b925-bdd862120cbe.png)
-## FreezerMain Page
-![FreezerMain Page](https://user-images.githubusercontent.com/80687195/132236737-2fc2851a-c4d2-4269-9d5e-3f25ab018ee3.png)
 ## Recipe Main Page
 ![RecipeMain Page](https://user-images.githubusercontent.com/80687195/132240481-36e26b84-c184-45ce-868b-e633602616c8.png)
 ## RecipeDetail Page
 ![RecipeDetail Page](https://user-images.githubusercontent.com/80687195/132235974-2945d446-199c-4917-a1ec-c87b60fcb0f0.png)
 ## FreezerMain Page
-![FreezerMain Page](https://user-images.githubusercontent.com/83802662/132276472-cd20356c-3760-479d-9152-040b5faa2275.png)
+![FreezerMain Page](https://user-images.githubusercontent.com/80687195/132280103-2c4a9c50-2d5c-4a16-9f1d-d709d7b18d74.png)
 ## FreezerDetail Page
 ![FreezerDetail Page](https://user-images.githubusercontent.com/83802662/132276840-962fdec0-a7de-46d7-a7bf-3817d445c46d.png)
 ## FreezerAdd Page
