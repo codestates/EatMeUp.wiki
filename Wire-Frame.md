@@ -19,7 +19,7 @@
 ## FreezerAdd Page
 ![FreezerAdd Page](https://user-images.githubusercontent.com/83802662/132277123-95d1469a-eb46-4c2f-b073-5d4111794894.png)
 ## MyPage
-![Mypage](https://user-images.githubusercontent.com/83802662/132292185-c2baa8fe-51a9-4611-8e35-776cd5c7f17c.png)
+![Mypage](https://user-images.githubusercontent.com/80687195/132339999-664dcf01-6a93-4b77-9ba1-90058fbf5ff4.png)
 ## MyPage Recipe List
 ![Mypage Recipe](https://user-images.githubusercontent.com/83802662/132292253-ffe7c6e2-f771-468e-9b03-934249790ff6.png)
 ## MyPage Like List
