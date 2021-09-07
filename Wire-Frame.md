@@ -1,5 +1,5 @@
 ## Landing Page
-![Landing Page](https://user-images.githubusercontent.com/83802662/132223525-38e0e036-e8bf-4fe3-b661-5b8fa8839fba.png)
+![Landing Page](https://user-images.githubusercontent.com/80687195/132339465-56a99727-68c9-4d74-ae1d-9e0d0cb9a8ea.png)
 ## Login Page
 ![Login Page](https://user-images.githubusercontent.com/83802662/132299279-3ac0e315-af9f-4eb3-ad25-ba01ac76c1de.png)
 ## Signup
