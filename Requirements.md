@@ -69,12 +69,45 @@
 
 ## Bare minimum requirements
 
-### 1. 
-- 
-- 
+### 1. 로그인
+- DB에 입력한 유저정보(id, password) -> id로 토큰생성 **accessToken, refreshToken**
+- 로그인한 유저의 DB에 **refreshToken** **넣어주기**
+- DB에 입력한 유저정보(id, password)와 일치하면 응답으로 유저데이터와 'ok' 보내주기
+
+### 2. 로그아웃
+- 요청한 유저를 DB에서 찾아 **refreshToken** **Null로 바꿔주기
+- **Cookie**의 **refreshToken, accessToken Null로 바꿔주기
+
+### 3. 회원가입
+- create : 요청이 오면(id, password, email, name) DB에 저장 - 성공하면 응답으로 'ok'
+
+### 4. 유저정보
+- read : 유저정보 전달
+- update : 유저정보 수정 (username, avartar)
+- delete : 유저정보 삭제 (계정)
+
+### 5. 식재료
+- create : 유저가 냉장고에 추가한 식재료 정보 저장
+- read : 냉장고에 포함된 식재료 정보 전달
+- update : 식재료 정보 수정
+- delete : 냉장고에 있던 식재료 삭제
+
+### 6. 레시피
+- create : 요리 레시피 API 활용하여 DB에 데이터 추가 
+- read : API 레시피 데이터 전달
+
+### 6. 포스트(유저레시피)
+- create : 유저가 작성한 레시피 저장
+- read : 레시피 정보 전달
+- update : 레시피 정보 수정
+- delete : 레시피 삭제
+
 
 ## Advanced
-- 
+- 유저정보 삭제시 유저가 작성했던 포스트도 함께 삭제
+- 냉장고 : 마켓 연동 구현
+- 관리자 : 요리 레시피 API 호출하여 신규 레시피 DB 업데이트
+
 
 ## Nightmare
-- 
+- follow / following 기능
