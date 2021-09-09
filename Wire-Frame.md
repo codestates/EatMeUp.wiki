@@ -13,19 +13,19 @@
 ## MyPage - FreezerMain
 ![마이페이지 - main](https://user-images.githubusercontent.com/80687195/132688873-e011670b-54a4-4cce-b2ec-6f5e0d397de7.png)
 ## FreezerDetail Modal창
-![FreezerDetail Page](https://user-images.githubusercontent.com/80687195/132280782-c250a2b0-4a5c-42e0-8013-f08924120ced.png)
+![냉장고 재료 상세 페이지(Modal)](https://user-images.githubusercontent.com/80687195/132689140-28b6720b-4515-4b11-876c-b92c71865123.png)
 ## FreezerAdd Modal창
-![FreezerAdd Page](https://user-images.githubusercontent.com/83802662/132277123-95d1469a-eb46-4c2f-b073-5d4111794894.png)\
+![냉장고 재료 추가 페이지(Modal)](https://user-images.githubusercontent.com/80687195/132689073-085c9c6a-f62e-451d-a355-8737c251c5e4.jpg)
+## MyPage Recipe List Page
+![마이페이지 - 내 레시피 리스트](https://user-images.githubusercontent.com/80687195/132689289-e304ee63-a036-4d04-92a1-71362a1c5526.png)
+## Recipe Posting Page
+![마이페이지-레시피추가](https://user-images.githubusercontent.com/80687195/132689392-16a2377c-4afa-4244-a465-dd17b5f2c303.png)
+## Recipe Edit Page
+![마이페이지-레시피 수정](https://user-images.githubusercontent.com/80687195/132689506-700fd1eb-3f60-4b35-9946-2847d57f7b96.png)
+## MyPage Like List Page
+![마이페이지 - like list](https://user-images.githubusercontent.com/80687195/132689585-124407b4-85f0-44c9-a94f-54a43cedd16e.png)
 ## MyPage User Information
 ![마이페이지 - 회원정보](https://user-images.githubusercontent.com/80687195/132341911-aed24d4d-678c-4fb5-b98e-606a06fa5d58.png)
-## MyPage Recipe List Page
-![Mypage Recipe](https://user-images.githubusercontent.com/80687195/132340815-f58e3719-efe6-4392-8c8e-2860bdeefa27.png)
-## Recipe Posting Page
-![Recipe Posting](https://user-images.githubusercontent.com/80687195/132340286-e99adb98-57ff-4a8d-a2bd-5b8e0258d3de.png)
-## Recipe Edit Page
-![Recipe edit](https://user-images.githubusercontent.com/80687195/132340383-b4e42027-2843-4628-97b3-bffab213730e.png)
-## MyPage Like List Page
-![Mypage Like](https://user-images.githubusercontent.com/83802662/132292699-b8f13c84-23bd-4fa2-976c-6c7977e14a5b.png)
 .
 .
 .
