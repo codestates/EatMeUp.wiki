@@ -55,11 +55,11 @@
 
 
 ## Advanced
-- 냉장고 : 마켓 연동 구현
+- follow / following 기능
 
 
 ## Nightmare
-- follow / following 기능
+- 냉장고 : 마켓 연동 구현
 - 
 
 
@@ -105,9 +105,9 @@
 
 ## Advanced
 - 유저정보 삭제시 유저가 작성했던 포스트도 함께 삭제
-- 냉장고 : 마켓 연동 구현
+- follow / following 기능
 - 관리자 : 요리 레시피 API 호출하여 신규 레시피 DB 업데이트
 
 
 ## Nightmare
-- follow / following 기능
+- 냉장고 : 마켓 연동 구현
