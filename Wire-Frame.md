@@ -13,7 +13,7 @@
 ## MyPage - FreezerMain
 ![마이페이지 - main](https://user-images.githubusercontent.com/80687195/132688873-e011670b-54a4-4cce-b2ec-6f5e0d397de7.png)
 ## FreezerDetail Modal창
-![냉장고 재료 상세 페이지(Modal)](https://user-images.githubusercontent.com/80687195/132689140-28b6720b-4515-4b11-876c-b92c71865123.png)
+![냉장고 재료 상세 페이지(Modal)](https://user-images.githubusercontent.com/80687195/132689936-57f1ee79-d70a-4c08-8e5a-9dc0b53be8ad.png)
 ## FreezerAdd Modal창
 ![냉장고 재료 추가 페이지(Modal)](https://user-images.githubusercontent.com/80687195/132689073-085c9c6a-f62e-451d-a355-8737c251c5e4.jpg)
 ## MyPage Recipe List Page
