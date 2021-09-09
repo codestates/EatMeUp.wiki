@@ -3,7 +3,7 @@
 ## Nav bar
 ![Navbar](https://user-images.githubusercontent.com/80687195/132688537-567c4a3f-305f-4a28-a15c-2f5305d0b9a0.png)
 ## Login Page
-![Login Page](https://user-images.githubusercontent.com/80687195/132659668-7854edcc-476f-412d-be71-0653d34e629d.png))
+![로그인페이지](https://user-images.githubusercontent.com/80687195/132688637-70f0a0ff-404f-44dd-90b7-297082a139fb.png)
 ## Signup
 ![Signup Page](https://user-images.githubusercontent.com/80687195/132339465-56a99727-68c9-4d74-ae1d-9e0d0cb9a8ea.png)
 ## Recipe Main Page
