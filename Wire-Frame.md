@@ -1,7 +1,7 @@
 ## Landing Page
 ![Landing Page](https://user-images.githubusercontent.com/80687195/132339638-0b4eb71b-3b18-4854-b0df-9657b9d3ff92.png)
 ## Nav bar
-![Navbar](https://user-images.githubusercontent.com/80687195/132339733-c4f41fb8-9b06-4675-bb19-89d4fa69b36d.png)
+![Navbar](https://user-images.githubusercontent.com/80687195/132688537-567c4a3f-305f-4a28-a15c-2f5305d0b9a0.png)
 ## Login Page
 ![Login Page](https://user-images.githubusercontent.com/80687195/132659668-7854edcc-476f-412d-be71-0653d34e629d.png))
 ## Signup
