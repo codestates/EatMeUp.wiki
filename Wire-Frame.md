@@ -5,13 +5,13 @@
 ## Login Page
 ![로그인페이지](https://user-images.githubusercontent.com/80687195/132688637-70f0a0ff-404f-44dd-90b7-297082a139fb.png)
 ## Signup
-![Signup Page](https://user-images.githubusercontent.com/80687195/132339465-56a99727-68c9-4d74-ae1d-9e0d0cb9a8ea.png)
+![회원가입페이지](https://user-images.githubusercontent.com/80687195/132688757-360083fb-7920-4990-b84f-7fec9a5c2148.png)
 ## Recipe Main Page
 ![RecipeMain Page](https://user-images.githubusercontent.com/80687195/132280232-39bc50e0-d9f3-4ca3-a872-1b6842463db0.jpg)
 ## RecipeDetail Page
 ![RecipeDetail Page](https://user-images.githubusercontent.com/83802662/132299030-07d79759-9377-4769-9628-8cf40ec2a139.png)
 ## MyPage - FreezerMain
-![Mypage](https://user-images.githubusercontent.com/80687195/132659303-c54a3010-6174-4b51-9656-2ab1a0321959.png)
+![마이페이지 - main](https://user-images.githubusercontent.com/80687195/132688873-e011670b-54a4-4cce-b2ec-6f5e0d397de7.png)
 ## FreezerDetail Modal창
 ![FreezerDetail Page](https://user-images.githubusercontent.com/80687195/132280782-c250a2b0-4a5c-42e0-8013-f08924120ced.png)
 ## FreezerAdd Modal창
