@@ -21,11 +21,11 @@
 ## Recipe Posting Page
 ![마이페이지-레시피추가](https://user-images.githubusercontent.com/80687195/132689392-16a2377c-4afa-4244-a465-dd17b5f2c303.png)
 ## Recipe Edit Page
-![마이페이지-레시피 수정](https://user-images.githubusercontent.com/80687195/132689506-700fd1eb-3f60-4b35-9946-2847d57f7b96.png)
+![마이페이지-레시피 수정](https://user-images.githubusercontent.com/80687195/132690454-cdc93307-62ae-4b0c-a7e6-87d82b36b6e3.png)
 ## MyPage Like List Page
 ![마이페이지 - like list](https://user-images.githubusercontent.com/80687195/132689585-124407b4-85f0-44c9-a94f-54a43cedd16e.png)
 ## MyPage User Information
-![마이페이지 - 회원정보](https://user-images.githubusercontent.com/80687195/132341911-aed24d4d-678c-4fb5-b98e-606a06fa5d58.png)
+![마이페이지 - 회원정보](https://user-images.githubusercontent.com/80687195/132690615-8915cf14-b359-4a4e-8a7d-51cafb1b743c.png)
 .
 .
 .
