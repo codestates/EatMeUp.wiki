@@ -26,6 +26,12 @@
 ![마이페이지 - like list](https://user-images.githubusercontent.com/80687195/132689585-124407b4-85f0-44c9-a94f-54a43cedd16e.png)
 ## MyPage User Information
 ![마이페이지 - 회원정보](https://user-images.githubusercontent.com/80687195/132690615-8915cf14-b359-4a4e-8a7d-51cafb1b743c.png)
+
+## 반응형을 위한 레이아웃 
+![반응형](https://user-images.githubusercontent.com/80687195/132855601-259e696f-7018-4e48-9055-1ed546dc43d2.png)
+
+## 관리자 페이지(advanced)
+![관리자페이지](https://user-images.githubusercontent.com/80687195/132855773-e59dbdc3-e8a6-4288-af3c-07da9d014af8.png)
 .
 .
 .
