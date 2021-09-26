@@ -1,5 +1,5 @@
 # About Project
-- [EatMeUP](https://github.com/codestates/EatMeUP/wiki)
+- [EatMeUp](https://github.com/codestates/EatMeUp/wiki)
 - [Tech Stack](https://github.com/codestates/EatMeUP/wiki/Tech-Stack)
 # Team: OSamEil
 - [Team Members](https://github.com/codestates/EatMeUP/wiki/Team-Members)
