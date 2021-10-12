@@ -47,6 +47,8 @@
 ![Server-Flow-Chart](https://user-images.githubusercontent.com/83802662/136338857-32480ba7-1ebb-416d-b3b2-a0e30b7715c5.jpg)
 ## API Document
 > [EatMeUp - API Document](https://juy5437.gitbook.io/eatmeup/)
+## Wiki
+> [EatMeUp - Wiki](https://github.com/codestates/EatMeUp/wiki)
 
 ## 팀원소개
 | 역할 |  이름  |   담당    | Github                                                                                                                                                                      |
